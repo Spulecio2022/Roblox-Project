@@ -1,4 +1,4 @@
-# 🐎 Roblox Mount System  
+# Roblox Mount System  
 ### Full Documentation for All 20 Scripts
 
 A modular, server‑authoritative mount system for Roblox featuring:
@@ -16,7 +16,7 @@ This README documents all 20 scripts, their responsibilities, and the current sy
 
 ---
 
-# 📦 Project Overview
+# Project Overview
 
 This mount system is designed to be:
 
@@ -27,9 +27,9 @@ This mount system is designed to be:
 
 ---
 
-# 🧱 Architecture Overview (All 20 Scripts)
+# Architecture Overview (All 20 Scripts)
 
-## 🟦 ServerScriptService (10 scripts)
+## ServerScriptService (10 scripts)
 
 1. **MainScript.lua**  
 2. **JumpHandler.lua**  
@@ -44,7 +44,7 @@ This mount system is designed to be:
 
 ---
 
-## 🟩 StarterPlayerScripts (7 scripts)
+## StarterPlayerScripts (7 scripts)
 
 11. **LocalScriptDismount.lua**  
 12. **LocalScriptJumpControl.lua**  
@@ -56,7 +56,7 @@ This mount system is designed to be:
 
 ---
 
-## 🟨 ReplicatedStorage Modules (3 scripts)
+## ReplicatedStorage Modules (3 scripts)
 
 18. **MountAnimationDictionary.lua**  
 19. **MountAttachmentHelper.lua**  
@@ -64,11 +64,11 @@ This mount system is designed to be:
 
 ---
 
-# 🧩 Script‑by‑Script Documentation
+# Script‑by‑Script Documentation
 
 ---
 
-# 🟦 ServerScriptService Scripts
+# ServerScriptService Scripts
 
 ---
 
@@ -208,7 +208,7 @@ This mount system is designed to be:
 
 ---
 
-# 🟩 StarterPlayerScripts
+# StarterPlayerScripts
 
 ---
 
@@ -298,7 +298,7 @@ This mount system is designed to be:
 
 ---
 
-# 🟨 ReplicatedStorage Modules
+# ReplicatedStorage Modules
 
 ---
 
@@ -320,28 +320,28 @@ Tags mount clones with their original mount type.
 
 ---
 
-# 🚀 Current System Status
+# Current System Status
 
-### ✔️ Mount Spawning  
+### Mount Spawning  
 Perfect — mount appears instantly and reliably.
 
-### ✔️ Riding & Movement  
+### Riding & Movement  
 Smooth, responsive, server‑authoritative.
 
-### ✔️ Animations (Riding, Idle, Trot)  
+### Animations (Riding, Idle, Trot)  
 Working, but follow animations trigger incorrectly.
 
-### ✔️ Dismounting  
+### Dismounting  
 Clean and reliable.
 
-### ✔️ Jumping  
+### Jumping  
 Functional but:
 
 - Jump height is short  
 - Gravity pulls mount down quickly  
 - Cooldown makes it feel stiff  
 
-### ✔️ Follow System  
+### Follow System  
 Functional but needs refinement:
 
 - Movement is slidey  
@@ -349,7 +349,7 @@ Functional but needs refinement:
 
 ---
 
-# 🛠 Known Issues / In‑Progress Work
+# Known Issues / In‑Progress Work
 
 ### 1. Follow System Slidey Movement  
 Likely due to AlignPosition responsiveness + damping.
@@ -365,7 +365,7 @@ Would improve responsiveness and eliminate slideiness.
 
 ---
 
-# 🧭 Roadmap
+# Roadmap
 
 ### Short‑Term  
 - Improve follow responsiveness  
