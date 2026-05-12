@@ -20,10 +20,10 @@ This README documents all 20 scripts, their responsibilities, and the current sy
 
 This mount system is designed to be:
 
-- **Secure** — server‑authoritative physics, ownership checks, and event validation  
-- **Modular** — each system is isolated and replaceable  
-- **Responsive** — client handles input, animations, and UX  
-- **Extensible** — supports multiple mount types via `OriginalMountName` and animation dictionaries  
+- **Secure** - server‑authoritative physics, ownership checks, and event validation  
+- **Modular** - each system is isolated and replaceable  
+- **Responsive** - client handles input, animations, and UX  
+- **Extensible** - supports multiple mount types via `OriginalMountName` and animation dictionaries  
 
 ---
 
@@ -323,7 +323,7 @@ Tags mount clones with their original mount type.
 # Current System Status
 
 ### Mount Spawning  
-Perfect — mount appears instantly and reliably.
+Perfect - mount appears instantly and reliably.
 
 ### Riding & Movement  
 Smooth, responsive, server‑authoritative.
